@@ -1,0 +1,64 @@
+name: shows
+
+on:
+  schedule:
+    # Daily refresh of the calendar feeds (~5:20am Pacific).
+    - cron: "20 13 * * *"
+    # Tuesday 6pm Pacific newsletter. GitHub cron is UTC-only, so run at both
+    # 01:02 and 02:02 UTC Wednesday; the script sends only once, at or after
+    # 18:00 America/Los_Angeles (covers PDT and PST).
+    - cron: "2 1 * * 3"
+    - cron: "2 2 * * 3"
+  workflow_dispatch:
+    inputs:
+      newsletter:
+        description: "Send newsletter? auto = only if due"
+        type: choice
+        options: [auto, always, never]
+        default: never
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shows
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Scrape, score, build calendars, maybe send newsletter
+        env:
+          LASTFM_API_KEY: ${{ secrets.LASTFM_API_KEY }}
+          BANDSINTOWN_APP_ID: ${{ secrets.BANDSINTOWN_APP_ID }}
+          SMTP_HOST: ${{ secrets.SMTP_HOST }}
+          SMTP_PORT: ${{ secrets.SMTP_PORT }}
+          SMTP_USER: ${{ secrets.SMTP_USER }}
+          SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+          NEWSLETTER_TO: ${{ secrets.NEWSLETTER_TO }}
+          NEWSLETTER_FROM: ${{ secrets.NEWSLETTER_FROM }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: python -m showfinder run --newsletter "${{ github.event.inputs.newsletter || 'auto' }}"
+
+      - name: Commit updated calendars and state
+        run: |
+          git config user.name "show-scrape bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs data
+          if git diff --cached --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Update shows $(date -u +%Y-%m-%dT%H:%MZ)"
+            git pull --rebase --autostash && git push
+          fi

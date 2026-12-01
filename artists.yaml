@@ -1,0 +1,56 @@
+# Artists you follow.
+#
+# Fields (only `name` is required):
+#   name:          as it appears on show listings
+#   tags:          [anywhere] → track this artist's shows everywhere, not just the Bay
+#   aliases:       other spellings to match ("Souljazz Orchestra")
+#   songkick_url:  pin the right Songkick page if the automatic lookup picks the wrong one
+#   spotify_id:    for reference
+#
+# Add more with:  python -m showfinder import-artists my_artists.txt
+# (one name per line, or a CSV export from Exportify — https://exportify.app)
+#
+# Seeded from Spotify followed artists on 2026-12-01 (the first 20 the Spotify
+# connector returns; import the rest with an Exportify CSV).
+
+artists:
+- name: The Algorithm
+  spotify_id: 14u4KXVp0iXQil79EpxXGc
+- name: Bikini Kill
+  spotify_id: 0gvHPdYxlU94W7V5MSIlFe
+- name: The Brains
+  spotify_id: 0ujJcXFGHsPI1zGj4UoTKH
+- name: Caravan of Thieves
+  spotify_id: 14vniO1UzLDNPLxDThpTYj
+- name: The Cat Empire
+  spotify_id: 023YMawCG3OvACmRjWxLWC
+- name: Diego's Umbrella
+  spotify_id: 070dPosTxl3Mz6wqZQZ7Gx
+- name: Dirtwire
+  spotify_id: 0hc2qwaU2xy7LUd0FRjcHK
+- name: Eva and the Vagabond Tales
+  spotify_id: 12liNL6Nr66VXAew05JCw8
+- name: From the Cradle to the Rave
+  spotify_id: 0yZF1P6x1JU6nJKRAXu0E1
+- name: Gypsy Jazz Caravan
+  spotify_id: 0SLHeCwwiwjCElg072D2g7
+- name: The Heavy
+  spotify_id: 0bZCak2tcRMY1dzEIuwF42
+- name: Imperial Leisure
+  spotify_id: 0BCEwn9PxFIhe99I8KI5wK
+- name: Little Big
+  spotify_id: 0pnd3MP2rxAzljR9AqXUJB
+- name: Luiz Bonfá
+  spotify_id: 174ThXFgQg2VCq9r3m8ceb
+- name: Lupe Fiasco
+  spotify_id: 01QTIT5P1pFP3QnnFSdsJf
+- name: Machine Head
+  spotify_id: 0lVlNsuGaOr9vMHCZIAKMt
+- name: Negative Scanner
+  spotify_id: 0w2LbgXfusTJ9klnLcu1VC
+- name: The Souljazz Orchestra
+  spotify_id: 0MiCOT2cVYso39XSskiUUo
+- name: This Way to the Egress
+  spotify_id: 0XUmpXTJg5hxxwokzBm8xW
+- name: Turisas
+  spotify_id: 0ykT1si9XRFPmEvWOnf4YI

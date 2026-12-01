@@ -1,0 +1,166 @@
+# show-scrape configuration
+# Artists live in artists.yaml, genre preferences in genres.yaml.
+
+timezone: America/Los_Angeles
+
+# How far ahead to look for shows.
+horizon_days: 180
+
+# ---------------------------------------------------------------------------
+# Areas
+# An event is kept if it falls inside an area that applies to it.
+#  - "bay" applies to every show (followed artists and discovery picks).
+#  - "anywhere" is unbounded, but only applies to artists tagged `anywhere`
+#    in artists.yaml (e.g. bands you'd travel for).
+# Location matching uses the city name first, then lat/lon if a source gives it.
+# ---------------------------------------------------------------------------
+areas:
+  bay:
+    label: Bay Area
+    applies_to: all
+    # SF, Peninsula, East Bay, South Bay and Santa Cruz. Add/remove freely.
+    cities:
+      # San Francisco
+      - San Francisco
+      - SF
+      - S.F.
+      # Peninsula
+      - Daly City
+      - Pacifica
+      - South San Francisco
+      - San Bruno
+      - Millbrae
+      - Burlingame
+      - San Mateo
+      - Belmont
+      - San Carlos
+      - Redwood City
+      - Menlo Park
+      - Atherton
+      - Palo Alto
+      - Stanford
+      - Half Moon Bay
+      # East Bay
+      - Oakland
+      - Berkeley
+      - Emeryville
+      - Alameda
+      - Albany
+      - El Cerrito
+      - Richmond
+      - San Leandro
+      - Hayward
+      - Fremont
+      - Castro Valley
+      - Orinda
+      - Walnut Creek
+      - Concord
+      - Pleasanton
+      - Livermore
+      - Martinez
+      # South Bay
+      - Mountain View
+      - Los Altos
+      - Sunnyvale
+      - Santa Clara
+      - Cupertino
+      - Campbell
+      - Los Gatos
+      - Saratoga
+      - San Jose
+      - S.J.
+      - Milpitas
+      # Santa Cruz area
+      - Santa Cruz
+      - Capitola
+      - Aptos
+      - Soquel
+      - Felton
+      - Ben Lomond
+      - Boulder Creek
+      - Brookdale
+      - Scotts Valley
+      - Watsonville
+    # Fallback box for events that only have coordinates (Santa Cruz → Richmond).
+    bbox:
+      south: 36.88
+      north: 37.98
+      west: -122.62
+      east: -121.70
+
+  anywhere:
+    label: Anywhere (tagged artists)
+    applies_to: tag
+    tag: anywhere
+    unbounded: true
+
+# ---------------------------------------------------------------------------
+# Sources
+# ---------------------------------------------------------------------------
+sources:
+  thelist:
+    enabled: true
+    base_url: http://www.foopee.com/punk/the-list/
+    max_pages: 30            # by-date.0.html … by-date.N.html (one page per week)
+
+  songkick_metro:
+    enabled: true
+    url: https://www.songkick.com/metro-areas/26330-us-sf-bay-area
+    max_pages: 20
+
+  songkick_artists:
+    # Per-artist tour calendars. Used for artists tagged `anywhere`
+    # (to see shows outside the Bay) and as a backstop for all followed artists.
+    enabled: true
+    scope: all               # "all" followed artists, or "tagged" (only `anywhere`)
+
+  bandsintown:
+    # Optional: needs a Bandsintown app_id in the BANDSINTOWN_APP_ID secret.
+    enabled: true
+
+  # Extra calendars to pull in, e.g. salsa venues or promoters that publish iCal.
+  ical_feeds: []
+  #  - name: Example salsa social
+  #    url: https://example.com/events.ics
+  #    category: salsa
+  #    city: San Francisco
+
+request:
+  user_agent: "show-scrape/1.0 (+https://github.com/dirtbag-scholar/show-scrape)"
+  delay_seconds: 1.0         # politeness delay between requests to the same site
+  timeout_seconds: 30
+  host_delays:               # per-site overrides
+    ws.audioscrobbler.com: 0.25
+
+# ---------------------------------------------------------------------------
+# Salsa: events matching these words (title, venue or performer tags) get
+# their own section in the newsletter and their own calendar feed.
+# ---------------------------------------------------------------------------
+salsa:
+  keywords: [salsa, bachata, timba, son cubano, mambo, latin dance, rueda, casino cubano, cumbia]
+  venues: [Cafe Cocomo, Roccapulco, Space 550, El Valenciano, La Pena Cultural Center]
+
+# ---------------------------------------------------------------------------
+# Discovery scoring (artists you don't follow yet)
+# ---------------------------------------------------------------------------
+scoring:
+  weights:
+    similarity: 60          # Last.fm "similar artist" match to anyone you follow (0–1)
+    genre: 35               # overlap of artist tags with genres.yaml `like`
+    dislike: 40             # penalty for overlap with genres.yaml `dislike`
+    cobill: 30              # shares a bill with an artist you follow (enough on its own)
+  min_score: 30             # minimum score to appear as a "might like" pick
+  max_picks: 25             # cap on picks per newsletter
+  similar_per_artist: 100   # how many similar artists to fetch per followed artist
+  cache_days: 30            # re-fetch Last.fm data after this many days
+  max_tag_lookups_per_run: 600  # new Last.fm tag lookups per run (rest wait for the next run)
+
+# ---------------------------------------------------------------------------
+# Newsletter
+# ---------------------------------------------------------------------------
+newsletter:
+  day: tuesday
+  hour: 18                  # 6pm local time
+  title: Bay Area Shows
+  coming_up_days: 14        # "this week & next" window for the top section
+  site_url: https://dirtbag-scholar.github.io/show-scrape/

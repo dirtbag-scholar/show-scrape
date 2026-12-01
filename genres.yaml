@@ -1,0 +1,26 @@
+# Genre preferences used to score artists you don't follow.
+# Tags come from Last.fm (e.g. "post-punk", "shoegaze", "salsa", "afrobeat").
+#
+# Each entry is either a plain tag or {tag, weight}. Weight defaults to 1.0.
+# Aliases let different spellings count as the same thing.
+#
+# Examples:
+# like:
+#   - post-punk
+#   - {tag: shoegaze, weight: 0.8}
+#   - salsa
+# dislike:
+#   - {tag: country, weight: 1.0}
+
+like: []
+
+dislike: []
+
+aliases:
+  postpunk: post-punk
+  post punk: post-punk
+  hip hop: hip-hop
+  hiphop: hip-hop
+  rnb: r&b
+  "rhythm and blues": r&b
+  salsa dura: salsa
