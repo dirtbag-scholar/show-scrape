@@ -1,0 +1,143 @@
+[
+ {
+  "date": "2026-12-26",
+  "venue": "Roccapulco",
+  "city": "San Francisco",
+  "performers": [
+   "Marimba Orquesta Maya Excelsior"
+  ],
+  "title": "Marimba Orquesta Maya Excelsior @ Roccapulco",
+  "time": "21:00",
+  "details": "",
+  "url": "https://www.songkick.com/concerts/43537228-marimba-orquesta-maya-excelsior-at-roccapulco?utm_medium=organic&utm_source=microformat",
+  "sources": [
+   "songkick"
+  ],
+  "region": "CA",
+  "country": "US",
+  "lat": 37.74715,
+  "lon": -122.41908,
+  "tags": [
+   "salsa"
+  ],
+  "category": "salsa",
+  "area": "bay",
+  "followed": [],
+  "score": 0.0,
+  "reasons": [],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "date": "2027-01-02",
+  "venue": "Yoshi's",
+  "city": "Oakland",
+  "performers": [
+   "Pacific Mambo Orchestra"
+  ],
+  "title": "Pacific Mambo Orchestra @ Yoshi's",
+  "time": "21:30",
+  "details": "",
+  "url": "https://www.songkick.com/concerts/43504991-pacific-mambo-orchestra-at-yoshis?utm_medium=organic&utm_source=microformat",
+  "sources": [
+   "songkick"
+  ],
+  "region": "CA",
+  "country": "US",
+  "lat": 37.79594,
+  "lon": -122.27829,
+  "tags": [
+   "salsa"
+  ],
+  "category": "salsa",
+  "area": "bay",
+  "followed": [],
+  "score": 0.0,
+  "reasons": [],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "date": "2027-01-03",
+  "venue": "Yoshi's",
+  "city": "Oakland",
+  "performers": [
+   "Pacific Mambo Orchestra"
+  ],
+  "title": "Pacific Mambo Orchestra @ Yoshi's",
+  "time": "21:00",
+  "details": "",
+  "url": "https://www.songkick.com/concerts/43504992-pacific-mambo-orchestra-at-yoshis?utm_medium=organic&utm_source=microformat",
+  "sources": [
+   "songkick"
+  ],
+  "region": "CA",
+  "country": "US",
+  "lat": 37.79594,
+  "lon": -122.27829,
+  "tags": [
+   "salsa"
+  ],
+  "category": "salsa",
+  "area": "bay",
+  "followed": [],
+  "score": 0.0,
+  "reasons": [],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "date": "2027-01-23",
+  "venue": "Roccapulco",
+  "city": "San Francisco",
+  "performers": [
+   "Duncan Dhu",
+   "Mikel Erentxun"
+  ],
+  "title": "Duncan Dhu @ Roccapulco",
+  "time": "21:00",
+  "details": "",
+  "url": "https://www.songkick.com/concerts/43545429-duncan-dhu-at-roccapulco?utm_medium=organic&utm_source=microformat",
+  "sources": [
+   "songkick"
+  ],
+  "region": "CA",
+  "country": "US",
+  "lat": 37.74715,
+  "lon": -122.41908,
+  "tags": [
+   "salsa"
+  ],
+  "category": "salsa",
+  "area": "bay",
+  "followed": [],
+  "score": 0.0,
+  "reasons": [],
+  "first_seen": "2026-12-02"
+ },
+ {
+  "date": "2027-03-13",
+  "venue": "UC Theatre",
+  "city": "Berkeley",
+  "performers": [
+   "Little BIG"
+  ],
+  "title": "Little BIG @ UC Theatre",
+  "time": "19:00",
+  "details": "",
+  "url": "https://www.songkick.com/concerts/43495716-little-big-at-uc-theatre?utm_medium=organic&utm_source=microformat",
+  "sources": [
+   "songkick"
+  ],
+  "region": "CA",
+  "country": "US",
+  "lat": 37.87182,
+  "lon": -122.26978,
+  "tags": [],
+  "category": "following",
+  "area": "bay",
+  "followed": [
+   "Little Big"
+  ],
+  "score": 0.0,
+  "reasons": [],
+  "first_seen": "2026-12-02"
+ }
+]

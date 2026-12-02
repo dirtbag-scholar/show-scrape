@@ -1,0 +1,97 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//show-scrape//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Shows — everything
+X-WR-TIMEZONE:America/Los_Angeles
+REFRESH-INTERVAL;VALUE=DURATION:PT12H
+X-PUBLISHED-TTL:PT12H
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:32b488ff3f5a62da@show-scrape
+DTSTAMP:20261202T222205Z
+DTSTART;TZID=America/Los_Angeles:20261226T210000
+DTEND;TZID=America/Los_Angeles:20261227T000000
+SUMMARY:💃 Marimba Orquesta Maya Excelsior @ Roccapulco
+LOCATION:Roccapulco\, San Francisco\, CA
+DESCRIPTION:Lineup: Marimba Orquesta Maya Excelsior\nhttps://www.songkick.
+ com/concerts/43537228-marimba-orquesta-maya-excelsior-at-roccapulco?utm_m
+ edium=organic&utm_source=microformat\nSources: songkick
+CATEGORIES:SALSA
+URL:https://www.songkick.com/concerts/43537228-marimba-orquesta-maya-excel
+ sior-at-roccapulco?utm_medium=organic&utm_source=microformat
+END:VEVENT
+BEGIN:VEVENT
+UID:142e7da0735c4d79@show-scrape
+DTSTAMP:20261202T222205Z
+DTSTART;TZID=America/Los_Angeles:20270102T213000
+DTEND;TZID=America/Los_Angeles:20270103T003000
+SUMMARY:💃 Pacific Mambo Orchestra @ Yoshi's
+LOCATION:Yoshi's\, Oakland\, CA
+DESCRIPTION:Lineup: Pacific Mambo Orchestra\nhttps://www.songkick.com/conc
+ erts/43504991-pacific-mambo-orchestra-at-yoshis?utm_medium=organic&utm_so
+ urce=microformat\nSources: songkick
+CATEGORIES:SALSA
+URL:https://www.songkick.com/concerts/43504991-pacific-mambo-orchestra-at-
+ yoshis?utm_medium=organic&utm_source=microformat
+END:VEVENT
+BEGIN:VEVENT
+UID:6fd6b89d3b6e6bd7@show-scrape
+DTSTAMP:20261202T222205Z
+DTSTART;TZID=America/Los_Angeles:20270103T210000
+DTEND;TZID=America/Los_Angeles:20270104T000000
+SUMMARY:💃 Pacific Mambo Orchestra @ Yoshi's
+LOCATION:Yoshi's\, Oakland\, CA
+DESCRIPTION:Lineup: Pacific Mambo Orchestra\nhttps://www.songkick.com/conc
+ erts/43504992-pacific-mambo-orchestra-at-yoshis?utm_medium=organic&utm_so
+ urce=microformat\nSources: songkick
+CATEGORIES:SALSA
+URL:https://www.songkick.com/concerts/43504992-pacific-mambo-orchestra-at-
+ yoshis?utm_medium=organic&utm_source=microformat
+END:VEVENT
+BEGIN:VEVENT
+UID:b2f3951ff8fa1383@show-scrape
+DTSTAMP:20261202T222205Z
+DTSTART;TZID=America/Los_Angeles:20270123T210000
+DTEND;TZID=America/Los_Angeles:20270124T000000
+SUMMARY:💃 Duncan Dhu\, Mikel Erentxun @ Roccapulco
+LOCATION:Roccapulco\, San Francisco\, CA
+DESCRIPTION:Lineup: Duncan Dhu\, Mikel Erentxun\nhttps://www.songkick.com/
+ concerts/43545429-duncan-dhu-at-roccapulco?utm_medium=organic&utm_source=
+ microformat\nSources: songkick
+CATEGORIES:SALSA
+URL:https://www.songkick.com/concerts/43545429-duncan-dhu-at-roccapulco?ut
+ m_medium=organic&utm_source=microformat
+END:VEVENT
+BEGIN:VEVENT
+UID:1741e9e4015dfcde@show-scrape
+DTSTAMP:20261202T222205Z
+DTSTART;TZID=America/Los_Angeles:20270313T190000
+DTEND;TZID=America/Los_Angeles:20270313T220000
+SUMMARY:★ Little Big @ UC Theatre
+LOCATION:UC Theatre\, Berkeley\, CA
+DESCRIPTION:Lineup: Little BIG\nhttps://www.songkick.com/concerts/43495716
+ -little-big-at-uc-theatre?utm_medium=organic&utm_source=microformat\nSour
+ ces: songkick
+CATEGORIES:FOLLOWING
+URL:https://www.songkick.com/concerts/43495716-little-big-at-uc-theatre?ut
+ m_medium=organic&utm_source=microformat
+END:VEVENT
+END:VCALENDAR
