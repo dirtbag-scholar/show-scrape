@@ -1,33 +1,5 @@
 [
  {
-  "date": "2026-12-26",
-  "venue": "Roccapulco",
-  "city": "San Francisco",
-  "performers": [
-   "Marimba Orquesta Maya Excelsior"
-  ],
-  "title": "Marimba Orquesta Maya Excelsior @ Roccapulco",
-  "time": "21:00",
-  "details": "",
-  "url": "https://www.songkick.com/concerts/43537228-marimba-orquesta-maya-excelsior-at-roccapulco?utm_medium=organic&utm_source=microformat",
-  "sources": [
-   "songkick"
-  ],
-  "region": "CA",
-  "country": "US",
-  "lat": 37.74715,
-  "lon": -122.41908,
-  "tags": [
-   "salsa"
-  ],
-  "category": "salsa",
-  "area": "bay",
-  "followed": [],
-  "score": 0.0,
-  "reasons": [],
-  "first_seen": "2026-12-02"
- },
- {
   "date": "2027-01-02",
   "venue": "Yoshi's",
   "city": "Oakland",
