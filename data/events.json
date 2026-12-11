@@ -86,6 +86,34 @@
  },
  {
   "date": "2027-03-13",
+  "venue": "Space 550",
+  "city": "San Francisco",
+  "performers": [
+   "Cult Member"
+  ],
+  "title": "Cult Member @ Space 550",
+  "time": "21:00",
+  "details": "",
+  "url": "https://www.songkick.com/concerts/43565378-cult-member-at-space-550?utm_medium=organic&utm_source=microformat",
+  "sources": [
+   "songkick"
+  ],
+  "region": "CA",
+  "country": "US",
+  "lat": 37.73989,
+  "lon": -122.40477,
+  "tags": [
+   "salsa"
+  ],
+  "category": "salsa",
+  "area": "bay",
+  "followed": [],
+  "score": 0.0,
+  "reasons": [],
+  "first_seen": "2026-12-10"
+ },
+ {
+  "date": "2027-03-13",
   "venue": "UC Theatre",
   "city": "Berkeley",
   "performers": [
