@@ -114,6 +114,62 @@
  },
  {
   "date": "2027-03-13",
+  "venue": "Space 550",
+  "city": "San Francisco",
+  "performers": [
+   "TDJ"
+  ],
+  "title": "TDJ @ Space 550",
+  "time": "21:00",
+  "details": "",
+  "url": "https://www.songkick.com/concerts/43565192-tdj-at-space-550?utm_medium=organic&utm_source=microformat",
+  "sources": [
+   "songkick"
+  ],
+  "region": "CA",
+  "country": "US",
+  "lat": 37.73989,
+  "lon": -122.40477,
+  "tags": [
+   "salsa"
+  ],
+  "category": "salsa",
+  "area": "bay",
+  "followed": [],
+  "score": 0.0,
+  "reasons": [],
+  "first_seen": "2026-12-12"
+ },
+ {
+  "date": "2027-03-13",
+  "venue": "UC Theater",
+  "city": "Berkeley",
+  "performers": [
+   "Little Big"
+  ],
+  "title": "",
+  "time": "6pm/7pm",
+  "details": "a/a $46.70 6pm/7pm #",
+  "url": "http://www.foopee.com/punk/the-list/by-date.13.html",
+  "sources": [
+   "thelist"
+  ],
+  "region": "CA",
+  "country": "US",
+  "lat": null,
+  "lon": null,
+  "tags": [],
+  "category": "following",
+  "area": "bay",
+  "followed": [
+   "Little Big"
+  ],
+  "score": 0.0,
+  "reasons": [],
+  "first_seen": "2026-12-12"
+ },
+ {
+  "date": "2027-03-13",
   "venue": "UC Theatre",
   "city": "Berkeley",
   "performers": [
