@@ -1,33 +1,5 @@
 [
  {
-  "date": "2027-01-02",
-  "venue": "Yoshi's",
-  "city": "Oakland",
-  "performers": [
-   "Pacific Mambo Orchestra"
-  ],
-  "title": "Pacific Mambo Orchestra @ Yoshi's",
-  "time": "21:30",
-  "details": "",
-  "url": "https://www.songkick.com/concerts/43504991-pacific-mambo-orchestra-at-yoshis?utm_medium=organic&utm_source=microformat",
-  "sources": [
-   "songkick"
-  ],
-  "region": "CA",
-  "country": "US",
-  "lat": 37.79594,
-  "lon": -122.27829,
-  "tags": [
-   "salsa"
-  ],
-  "category": "salsa",
-  "area": "bay",
-  "followed": [],
-  "score": 0.0,
-  "reasons": [],
-  "first_seen": "2026-12-02"
- },
- {
   "date": "2027-01-03",
   "venue": "Yoshi's",
   "city": "Oakland",
