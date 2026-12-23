@@ -85,6 +85,36 @@
   "first_seen": "2026-12-02"
  },
  {
+  "date": "2027-02-18",
+  "venue": "Moe's Alley",
+  "city": "Santa Cruz",
+  "performers": [
+   "Spaghetti Cumbia",
+   "The Rumba Madre",
+   "Flaco el Jandro"
+  ],
+  "title": "Spaghetti Cumbia @ Moe's Alley",
+  "time": "20:00",
+  "details": "",
+  "url": "https://www.songkick.com/concerts/43590148-spaghetti-cumbia-at-moes-alley?utm_medium=organic&utm_source=microformat",
+  "sources": [
+   "songkick"
+  ],
+  "region": "CA",
+  "country": "US",
+  "lat": 36.98752,
+  "lon": -121.98293,
+  "tags": [
+   "salsa"
+  ],
+  "category": "salsa",
+  "area": "bay",
+  "followed": [],
+  "score": 0.0,
+  "reasons": [],
+  "first_seen": "2026-12-23"
+ },
+ {
   "date": "2027-03-13",
   "venue": "Space 550",
   "city": "San Francisco",
