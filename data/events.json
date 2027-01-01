@@ -37,7 +37,7 @@
   ],
   "title": "Pacific Mambo Orchestra @ Yoshi's",
   "time": "7pm",
-  "details": "21+ $65-$36 6:309pm/7pm and 8:45pm/9pm [ Dec 28 - Jan 3 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | ] [ | ] %% {\"update_time\": 1798714845} %% var gaJsHost = ((\"https:\" == document.location.protocol) ? \"https://ssl.\" : \"http://www.\"); document.write(unescape(\"%3Cscript src='\" + gaJsHost + \"google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E\")); try { var pageTracker = _gat._getTracker(\"UA-2878610-1\"); pageTracker._trackPageview(); } catch(err) {}",
+  "details": "21+ $65-$36 6:309pm/7pm and 8:45pm/9pm [ Dec 28 - Jan 3 | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | | ] [ | ] %% {\"update_time\": 1798801245} %% var gaJsHost = ((\"https:\" == document.location.protocol) ? \"https://ssl.\" : \"http://www.\"); document.write(unescape(\"%3Cscript src='\" + gaJsHost + \"google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E\")); try { var pageTracker = _gat._getTracker(\"UA-2878610-1\"); pageTracker._trackPageview(); } catch(err) {}",
   "url": "http://www.foopee.com/punk/the-list/by-date.0.html",
   "sources": [
    "songkick",
@@ -56,6 +56,35 @@
   "score": 0.0,
   "reasons": [],
   "first_seen": "2026-12-02"
+ },
+ {
+  "date": "2027-01-06",
+  "venue": "Upcider",
+  "city": "San Francisco",
+  "performers": [
+   "Rick Washington",
+   "DJ WaltDigz"
+  ],
+  "title": "Copy of Salsa in the City: El Timbon 2027 @ Upcider",
+  "time": "19:30",
+  "details": "",
+  "url": "https://www.songkick.com/festivals/3820666-copy-of-salsa-in-the-city-el-timbon/id/43597675-copy-of-salsa-in-the-city-el-timbon-2027?utm_medium=organic&utm_source=microformat",
+  "sources": [
+   "songkick"
+  ],
+  "region": "CA",
+  "country": "US",
+  "lat": null,
+  "lon": null,
+  "tags": [
+   "salsa"
+  ],
+  "category": "salsa",
+  "area": "bay",
+  "followed": [],
+  "score": 0.0,
+  "reasons": [],
+  "first_seen": "2027-01-01"
  },
  {
   "date": "2027-01-23",

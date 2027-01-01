@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:142e7da0735c4d79@show-scrape
-DTSTAMP:20261231T203434Z
+DTSTAMP:20270101T205349Z
 DTSTART;TZID=America/Los_Angeles:20270102T190000
 DTEND;TZID=America/Los_Angeles:20270102T220000
 SUMMARY:💃 Pacific Mambo Orchestra @ Yoshi's
@@ -39,14 +39,14 @@ URL:http://www.foopee.com/punk/the-list/by-date.0.html
 END:VEVENT
 BEGIN:VEVENT
 UID:6fd6b89d3b6e6bd7@show-scrape
-DTSTAMP:20261231T203434Z
+DTSTAMP:20270101T205349Z
 DTSTART;TZID=America/Los_Angeles:20270103T190000
 DTEND;TZID=America/Los_Angeles:20270103T220000
 SUMMARY:💃 Pacific Mambo Orchestra @ Yoshi's
 LOCATION:Yoshi's\, Oakland\, CA
 DESCRIPTION:Lineup: Pacific Mambo Orchestra\n21+ $65-$36 6:309pm/7pm and 8
  :45pm/9pm [ Dec 28 - Jan 3 | | | | | | | | | | | | | | | | | | | | | | | 
- | | | | | | | | | | | | | ] [ | ] %% {"update_time": 1798714845} %% var g
+ | | | | | | | | | | | | | ] [ | ] %% {"update_time": 1798801245} %% var g
  aJsHost = (("https:" == document.location.protocol) ? "https://ssl." : "h
  ttp://www.")\; document.write(unescape("%3Cscript src='" + gaJsHost + "go
  ogle-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"))\; try
@@ -57,8 +57,25 @@ CATEGORIES:SALSA
 URL:http://www.foopee.com/punk/the-list/by-date.0.html
 END:VEVENT
 BEGIN:VEVENT
+UID:1fe0e67856e17e91@show-scrape
+DTSTAMP:20270101T205349Z
+DTSTART;TZID=America/Los_Angeles:20270106T193000
+DTEND;TZID=America/Los_Angeles:20270106T223000
+SUMMARY:💃 Rick Washington\, DJ WaltDigz @ Upcider
+LOCATION:Upcider\, San Francisco\, CA
+DESCRIPTION:Lineup: Rick Washington\, DJ WaltDigz\nCopy of Salsa in the Ci
+ ty: El Timbon 2027 @ Upcider\nhttps://www.songkick.com/festivals/3820666-
+ copy-of-salsa-in-the-city-el-timbon/id/43597675-copy-of-salsa-in-the-city
+ -el-timbon-2027?utm_medium=organic&utm_source=microformat\nSources: songk
+ ick
+CATEGORIES:SALSA
+URL:https://www.songkick.com/festivals/3820666-copy-of-salsa-in-the-city-e
+ l-timbon/id/43597675-copy-of-salsa-in-the-city-el-timbon-2027?utm_medium=
+ organic&utm_source=microformat
+END:VEVENT
+BEGIN:VEVENT
 UID:b2f3951ff8fa1383@show-scrape
-DTSTAMP:20261231T203434Z
+DTSTAMP:20270101T205349Z
 DTSTART;TZID=America/Los_Angeles:20270123T210000
 DTEND;TZID=America/Los_Angeles:20270124T000000
 SUMMARY:💃 Duncan Dhu\, Mikel Erentxun @ Roccapulco
@@ -72,7 +89,7 @@ URL:https://www.songkick.com/concerts/43545429-duncan-dhu-at-roccapulco?ut
 END:VEVENT
 BEGIN:VEVENT
 UID:bb1bbeec59dc7f51@show-scrape
-DTSTAMP:20261231T203434Z
+DTSTAMP:20270101T205349Z
 DTSTART;TZID=America/Los_Angeles:20270218T200000
 DTEND;TZID=America/Los_Angeles:20270218T230000
 SUMMARY:💃 Spaghetti Cumbia\, The Rumba Madre\, Flaco el Jandro @ Moe's 
@@ -87,7 +104,7 @@ URL:https://www.songkick.com/concerts/43590148-spaghetti-cumbia-at-moes-al
 END:VEVENT
 BEGIN:VEVENT
 UID:eac3320670621c23@show-scrape
-DTSTAMP:20261231T203434Z
+DTSTAMP:20270101T205349Z
 DTSTART;TZID=America/Los_Angeles:20270313T210000
 DTEND;TZID=America/Los_Angeles:20270314T000000
 SUMMARY:💃 Cult Member @ Space 550
@@ -101,7 +118,7 @@ URL:https://www.songkick.com/concerts/43565378-cult-member-at-space-550?ut
 END:VEVENT
 BEGIN:VEVENT
 UID:75752c852e9af60a@show-scrape
-DTSTAMP:20261231T203434Z
+DTSTAMP:20270101T205349Z
 DTSTART;TZID=America/Los_Angeles:20270313T210000
 DTEND;TZID=America/Los_Angeles:20270314T000000
 SUMMARY:💃 TDJ @ Space 550
